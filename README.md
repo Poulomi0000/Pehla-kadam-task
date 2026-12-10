@@ -33,5 +33,4 @@ python -m pip install -r requirements.txt
 python -m streamlit run app.py
 ```
 
-## Deploy
-Add `OPENAI_API_KEY` to your hosting platform's Secrets settings (for Streamlit Community Cloud, use the app's Secrets settings). Keep `support_messages_200.csv` in the same folder as `app.py`. Do not upload `.env` to GitHub.
+
